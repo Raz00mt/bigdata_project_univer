@@ -1,0 +1,11 @@
+# Airflow
+logs/
+airflow.cfg
+__pycache__/
+*.pyc
+
+# Env
+.env
+
+# Data
+*.csv
